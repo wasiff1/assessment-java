@@ -3,9 +3,9 @@
 
 ## 🛠️ Tech Stack
 
-- Java
-- Spring Boot
-- Spring Data JPA
+- Java 17
+- Spring Boot 4.x
+- Spring Data JPA 
 - Maven
 - H2 / MySQL (configurable)
 
